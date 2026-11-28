@@ -1,3 +1,133 @@
+local function setup_bufferline()
+    local cc = require("palette").load()
+    local highlights = {}
+    if not vim.tbl_isempty(cc) then
+        highlights = {
+            fill               = { bg = "NONE" },
+            background         = { bg = cc.bg, fg = cc.fg },
+            buffer_selected    = { fg = cc.bg, bg = cc.primary, bold = false, italic = false },
+            buffer_visible     = { bg = cc.bg, fg = cc.secondary },
+            separator          = { fg = cc.bg, bg = cc.bg },
+            separator_selected = { fg = cc.bg, bg = cc.primary },
+            separator_visible  = { fg = cc.bg, bg = cc.bg },
+            indicator_selected = { fg = cc.primary, bg = cc.primary },
+            modified           = { fg = cc.cursorline_bg, bg = cc.bg },
+            modified_visible   = { fg = cc.cursorline_bg, bg = cc.bg },
+            modified_selected  = { fg = cc.cursorline_bg, bg = cc.primary },
+        }
+    end
+
+    require("bufferline").setup({
+        options = {
+            themable                = false,
+            mode                    = "buffers",
+            offsets                 = {
+                { filetype = "NvimTree", text = "File Explorer", text_align = "left", separator = true },
+            },
+            color_icons             = true,
+            show_buffer_icons       = true,
+            show_buffer_close_icons = false,
+            show_close_icon         = false,
+            persist_buffer_sort     = true,
+            enforce_regular_tabs    = false,
+            always_show_bufferline  = false,
+            sort_by                 = "id",
+        },
+        highlights = highlights,
+    })
+end
+
+local function setup_lualine()
+    local cc = require("palette").load()
+    if vim.tbl_isempty(cc) then
+        require("lualine").setup({ options = { theme = "auto" } })
+        return
+    end
+
+    local NONE = "NONE"
+    require("lualine").setup({
+        options = {
+            theme                = {
+                normal   = {
+                    a = { fg = cc.bg, bg = cc.primary, gui = "bold" },
+                    b = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    c = { fg = cc.primary, bg = NONE },
+                    x = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    y = { fg = cc.fg, bg = cc.darker },
+                    z = { fg = cc.bg, bg = cc.primary },
+                },
+                insert   = {
+                    a = { fg = cc.bg, bg = cc.tertiary, gui = "bold" },
+                    b = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    c = { fg = cc.tertiary, bg = NONE },
+                    x = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    y = { fg = cc.fg, bg = cc.darker },
+                    z = { fg = cc.bg, bg = cc.tertiary },
+                },
+                visual   = {
+                    a = { fg = cc.bg, bg = cc.fg, gui = "bold" },
+                    b = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    c = { fg = cc.secondary, bg = NONE },
+                    x = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    y = { fg = cc.fg, bg = cc.darker },
+                    z = { fg = cc.bg, bg = cc.fg },
+                },
+                replace  = {
+                    a = { fg = cc.bg, bg = cc.error, gui = "bold" },
+                    b = { fg = cc.tree_indent_marker, bg = NONE },
+                    c = { fg = cc.primary, bg = NONE },
+                    x = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    y = { fg = cc.fg, bg = cc.darker },
+                    z = { fg = cc.bg, bg = cc.error },
+                },
+                inactive = {
+                    a = { fg = cc.fg, bg = cc.bg },
+                    b = { fg = cc.tree_indent_marker, bg = cc.bg },
+                    c = { fg = cc.primary, bg = NONE },
+                    x = { fg = cc.tree_indent_marker, bg = cc.darker },
+                    y = { fg = cc.fg, bg = cc.darker },
+                    z = { fg = cc.fg, bg = cc.bg },
+                },
+            },
+            component_separators = { left = "|", right = "|" },
+            section_separators   = { left = "", right = "" },
+        },
+        sections = {
+            lualine_a = { "mode" },
+            lualine_b = {
+                { "branch", color = { fg = cc.branch, bg = cc.darker } },
+                {
+                    "filename",
+                    path = 0,
+                    color = { fg = cc.fg, bg = cc.darker },
+                    symbols = { modified = "● ", readonly = "✘ ", unnamed = "[No Name]" }
+                },
+            },
+            lualine_c = {},
+            lualine_x = {
+                {
+                    "fileformat",
+                    color = { fg = cc.fg, bg = cc.darker },
+                    symbols = { unix = "unix", dos = "DOS", mac = "Mac" }
+                },
+                { "filetype", color = { fg = cc.fg, bg = cc.darker } },
+                { "progress", color = { fg = cc.fg, bg = cc.darker } },
+            },
+            lualine_y = {},
+            lualine_z = { "location" },
+        },
+    })
+end
+
+_G.reload_plugin_colors = function()
+    if package.loaded["bufferline"] then
+        setup_bufferline()
+    end
+    if package.loaded["lualine"] then
+        setup_lualine()
+    end
+end
+
 return {
     -- ── Shared dependencies ────────────────────────────────────────────────
     { "nvim-lua/plenary.nvim",       lazy = true },
@@ -263,132 +393,13 @@ return {
     {
         "akinsho/bufferline.nvim",
         event = "VeryLazy",
-        config = function()
-            local cc_ok, cc = pcall(require, "carboncopy")
-
-            local highlights = {}
-            if cc_ok then
-                highlights = {
-                    fill               = { bg = "NONE" },
-                    background         = { bg = cc.bg, fg = cc.fg },
-                    buffer_selected    = { fg = cc.bg, bg = cc.primary, bold = false, italic = false },
-                    buffer_visible     = { bg = cc.bg, fg = cc.secondary },
-                    separator          = { fg = cc.bg, bg = cc.bg },
-                    separator_selected = { fg = cc.bg, bg = cc.primary },
-                    separator_visible  = { fg = cc.bg, bg = cc.bg },
-                    indicator_selected = { fg = cc.primary, bg = cc.primary },
-                    modified           = { fg = cc.cursorline_bg, bg = cc.bg },
-                    modified_visible   = { fg = cc.cursorline_bg, bg = cc.bg },
-                    modified_selected  = { fg = cc.cursorline_bg, bg = cc.primary },
-                }
-            end
-
-            require("bufferline").setup({
-                options = {
-                    themable                = false,
-                    mode                    = "buffers",
-                    offsets                 = {
-                        { filetype = "NvimTree", text = "File Explorer", text_align = "left", separator = true },
-                    },
-                    color_icons             = true,
-                    show_buffer_icons       = true,
-                    show_buffer_close_icons = false,
-                    show_close_icon         = false,
-                    persist_buffer_sort     = true,
-                    enforce_regular_tabs    = false,
-                    always_show_bufferline  = false,
-                    sort_by                 = "id",
-                },
-                highlights = highlights,
-            })
-        end,
+        config = setup_bufferline,
     },
 
     -- ── Statusline ─────────────────────────────────────────────────────────
     {
         "nvim-lualine/lualine.nvim",
         event = "VeryLazy",
-        config = function()
-            local cc_ok, cc = pcall(require, "carboncopy")
-
-            if not cc_ok then
-                require("lualine").setup({ options = { theme = "auto" } })
-                return
-            end
-
-            local NONE = "NONE"
-            require("lualine").setup({
-                options = {
-                    theme                = {
-                        normal   = {
-                            a = { fg = cc.bg, bg = cc.primary, gui = "bold" },
-                            b = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            c = { fg = cc.primary, bg = NONE },
-                            x = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            y = { fg = cc.fg, bg = cc.darker },
-                            z = { fg = cc.bg, bg = cc.primary },
-                        },
-                        insert   = {
-                            a = { fg = cc.bg, bg = cc.tertiary, gui = "bold" },
-                            b = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            c = { fg = cc.tertiary, bg = NONE },
-                            x = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            y = { fg = cc.fg, bg = cc.darker },
-                            z = { fg = cc.bg, bg = cc.tertiary },
-                        },
-                        visual   = {
-                            a = { fg = cc.bg, bg = cc.fg, gui = "bold" },
-                            b = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            c = { fg = cc.secondary, bg = NONE },
-                            x = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            y = { fg = cc.fg, bg = cc.darker },
-                            z = { fg = cc.bg, bg = cc.fg },
-                        },
-                        replace  = {
-                            a = { fg = cc.bg, bg = cc.error, gui = "bold" },
-                            b = { fg = cc.tree_indent_marker, bg = NONE },
-                            c = { fg = cc.primary, bg = NONE },
-                            x = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            y = { fg = cc.fg, bg = cc.darker },
-                            z = { fg = cc.bg, bg = cc.error },
-                        },
-                        inactive = {
-                            a = { fg = cc.fg, bg = cc.bg },
-                            b = { fg = cc.tree_indent_marker, bg = cc.bg },
-                            c = { fg = cc.primary, bg = NONE },
-                            x = { fg = cc.tree_indent_marker, bg = cc.darker },
-                            y = { fg = cc.fg, bg = cc.darker },
-                            z = { fg = cc.fg, bg = cc.bg },
-                        },
-                    },
-                    component_separators = { left = "|", right = "|" },
-                    section_separators   = { left = "", right = "" },
-                },
-                sections = {
-                    lualine_a = { "mode" },
-                    lualine_b = {
-                        { "branch", color = { fg = cc.branch, bg = cc.darker } },
-                        {
-                            "filename",
-                            path = 0,
-                            color = { fg = cc.fg, bg = cc.darker },
-                            symbols = { modified = "● ", readonly = "✘ ", unnamed = "[No Name]" }
-                        },
-                    },
-                    lualine_c = {},
-                    lualine_x = {
-                        {
-                            "fileformat",
-                            color = { fg = cc.fg, bg = cc.darker },
-                            symbols = { unix = "unix", dos = "DOS", mac = "Mac" }
-                        },
-                        { "filetype", color = { fg = cc.fg, bg = cc.darker } },
-                        { "progress", color = { fg = cc.fg, bg = cc.darker } },
-                    },
-                    lualine_y = {},
-                    lualine_z = { "location" },
-                },
-            })
-        end,
+        config = setup_lualine,
     },
 }

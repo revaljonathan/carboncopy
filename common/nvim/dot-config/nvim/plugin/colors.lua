@@ -6,8 +6,9 @@ end
 vim.o.termguicolors = true
 vim.g.colors_name = "carboncopy"
 
-local cc_ok, cc = pcall(require, "carboncopy")
-if not cc_ok or type(cc) ~= "table" then
+local palette = require("palette")
+local cc = palette.load()
+if type(cc) ~= "table" or vim.tbl_isempty(cc) then
     return
 end
 
@@ -230,10 +231,51 @@ end
 
 _G.reload_colorscheme = function()
     package.loaded["carboncopy"] = nil
+    package.loaded["palette"] = nil
     pcall(dofile, vim.fn.stdpath("config") .. "/plugin/colors.lua")
+    if _G.reload_plugin_colors then
+        pcall(_G.reload_plugin_colors)
+    end
 end
 
 vim.api.nvim_create_user_command("ColorschemeReload", function()
     _G.reload_colorscheme()
-    vim.notify("Carboncopy colors reloaded", vim.log.levels.INFO)
-end, { desc = "Reload Carboncopy colorscheme" })
+    vim.notify("Colorscheme reloaded", vim.log.levels.INFO)
+end, { desc = "Reload colagen/carboncopy colorscheme" })
+
+if not _G._colagen_watcher_started then
+    _G._colagen_watcher_started = true
+    local uv = vim.uv or vim.loop
+    local watch_dir = vim.fn.fnamemodify(palette.generated_path, ":h")
+    local target_name = vim.fn.fnamemodify(palette.generated_path, ":t")
+
+    if uv and uv.fs_stat(watch_dir) then
+        local watcher = uv.new_fs_event()
+        local timer = uv.new_timer()
+
+        if watcher and timer then
+            watcher:start(watch_dir, {}, function(err, filename)
+                if err then
+                    return
+                end
+                if filename and filename ~= target_name then
+                    return
+                end
+                timer:stop()
+                timer:start(80, 0, vim.schedule_wrap(function()
+                    _G.reload_colorscheme()
+                end))
+            end)
+
+            vim.api.nvim_create_autocmd("VimLeavePre", {
+                once = true,
+                callback = function()
+                    timer:stop()
+                    timer:close()
+                    watcher:stop()
+                    watcher:close()
+                end,
+            })
+        end
+    end
+end

@@ -6,10 +6,10 @@ hook = "pkill -sigusr1 kitty"
 [templates.quickshell]
 template = "~/.config/colagen/templates/quickshell.json"
 output = "~/.config/quickshell/Colors.json"
-[templates.waybar]
 
-template = "~/.config/colagen/templates/waybar.css"
-output = "~/.config/waybar/colagen.css"
+[templates.nvim]
+template = "~/.config/colagen/templates/neovim.lua"
+output = "~/.cache/colagen/nvim.lua"
 
 [templates.niri]
 template = "~/.config/colagen/templates/niri.kdl"
