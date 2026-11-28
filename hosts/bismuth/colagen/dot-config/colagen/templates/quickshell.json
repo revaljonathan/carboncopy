@@ -19,7 +19,7 @@
     "red": "{{ .colors.error.hex }}",
     "yellow": "{{ .colors.warning.hex }}",
     "peach": "{{ .colors.primary.hex }}",
-    "forceblue": "{{ .colors.special.hex }}",
+    "forceblue": "{{ .colors.secondary.hex }}",
 
     "border": "{{ .colors.border.base.hex }}",
     "graph": "{{ .colors.elevated.hex }}",
