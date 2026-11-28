@@ -1,0 +1,35 @@
+[colors]
+primary = "{{ .colors.primary.hex }}"
+on_primary = "{{ .colors.base.hex }}"
+primary_container = "{{ .colors.primary.hex }}"
+on_primary_container = "{{ .colors.base.hex }}"
+
+secondary = "{{ .colors.secondary.hex }}"
+on_secondary = "{{ .colors.base.hex }}"
+secondary_container = "{{ .colors.secondary.hex }}"
+on_secondary_container = "{{ .colors.base.hex }}"
+
+tertiary = "{{ .colors.tertiary.hex }}"
+on_tertiary = "{{ .colors.base.hex }}"
+tertiary_container = "{{ .colors.tertiary.hex }}"
+on_tertiary_container = "{{ .colors.base.hex }}"
+
+error = "{{ .colors.error.hex }}"
+on_error = "{{ .colors.base.hex }}"
+error_container = "{{ .colors.error.hex }}"
+on_error_container = "{{ .colors.base.hex }}"
+
+surface = "{{ .colors.base.hex }}"
+on_surface = "{{ .colors.main.hex }}"
+on_surface_variant = "{{ .colors.subtext.hex }}"
+
+surface_container_low = "{{ .colors.base.hex }}"
+surface_container = "{{ .colors.surface.hex }}"
+surface_container_high = "{{ .colors.elevated.hex }}"
+surface_container_highest = "{{ .colors.border.base.hex }}"
+
+outline_variant = "{{ .colors.border.base.hex }}"
+shadow = "{{ .colors.scrim.hex }}"
+scrim = "{{ .colors.scrim.hex }}"
+hover = "{{ .colors.elevated.hex }}"
+on_hover = "{{ .colors.main.hex }}"

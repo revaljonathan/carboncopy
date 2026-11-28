@@ -1,0 +1,50 @@
+[templates.kitty]
+template = "~/.config/colagen/templates/kitty.conf"
+output = "~/.config/kitty/kittheme.conf"
+hook = "pkill -sigusr1 kitty"
+
+[templates.quickshell]
+template = "~/.config/colagen/templates/quickshell.json"
+output = "~/.config/quickshell/Colors.json"
+[templates.waybar]
+
+template = "~/.config/colagen/templates/waybar.css"
+output = "~/.config/waybar/colagen.css"
+
+[templates.niri]
+template = "~/.config/colagen/templates/niri.kdl"
+output = "~/.config/niri/colors.kdl"
+
+[templates.btop]
+template = "~/.config/colagen/templates/btop.theme"
+output = "~/.config/btop/themes/colagen.theme"
+hook = "pkill -sigusr2 btop"
+
+[templates.cava]
+template = "~/.config/colagen/templates/cava.ini"
+output = "~/.config/cava/themes/colagen"
+hook = "pkill -sigusr1 cava"
+
+[templates.gtk3]
+template = "~/.config/colagen/templates/gtk3.css"
+output = "~/.config/gtk-3.0/colors.css"
+
+[templates.gtk4]
+template = "~/.config/colagen/templates/gtk4.css"
+output = "~/.config/gtk-4.0/colors.css"
+
+[templates.luciole]
+template = "~/.config/colagen/templates/luciole.toml"
+output = "~/.config/luciole/colors.toml"
+
+[templates.zathura]
+template = "~/.config/colagen/templates/zathura"
+output = "~/.config/zathura/zathurarc"
+
+[templates.qt5ct]
+template = "~/.config/colagen/templates/qtct.conf"
+output = "~/.config/qt5ct/colors/colagen.conf"
+
+[templates.qt6ct]
+template = "~/.config/colagen/templates/qtct.conf"
+output = "~/.config/qt6ct/colors/colagen.conf"

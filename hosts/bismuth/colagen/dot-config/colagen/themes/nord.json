@@ -1,0 +1,23 @@
+{
+  "scrim": "#2e3440",
+  "base": "#3b4252",
+  "surface": "#434c5e",
+  "elevated": "#4c566a",
+  "border": {
+    "base": "#616e88",
+    "surface": "#7b88a1"
+  },
+  "text": {
+    "dim": "#7b88a1",
+    "subtext": "#a3abbd",
+    "main": "#d8dee9",
+    "bright": "#eceff4"
+  },
+  "primary": "#81a1c1",
+  "secondary": "#b48ead",
+  "tertiary": "#5e81ac",
+  "error": "#bf616a",
+  "warning": "#ebcb8b",
+  "success": "#a3be8c",
+  "special": "#88c0d0"
+}

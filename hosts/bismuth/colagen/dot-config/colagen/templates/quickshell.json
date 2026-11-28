@@ -1,0 +1,30 @@
+{
+    "shadow": "{{ .colors.scrim.hex }}",
+    "crust": "{{ .colors.scrim.hex }}",
+    "base": "{{ .colors.base.hex }}",
+    "container": "{{ .colors.surface.hex }}",
+    "containerHigh": "{{ .colors.surface.hex }}",
+    "containerHighest": "{{ .colors.surface.hex }}",
+
+    "outlinevar": "{{ .colors.border.surface.hex }}",
+    "tertiary": "{{ .colors.tertiary.hex }}",
+    "outline": "{{ .colors.border.base.hex }}",
+    "green": "{{ .colors.success.hex }}",
+    "primary": "{{ .colors.primary.hex }}",
+    "on_primary": "{{ .colors.base.hex }}",
+
+    "fg": "{{ .colors.main.hex }}",
+    "onfg": "{{ .colors.base.hex }}",
+    "error": "{{ .colors.error.hex }}",
+    "red": "{{ .colors.error.hex }}",
+    "yellow": "{{ .colors.warning.hex }}",
+    "peach": "{{ .colors.primary.hex }}",
+    "forceblue": "{{ .colors.special.hex }}",
+
+    "border": "{{ .colors.border.base.hex }}",
+    "graph": "{{ .colors.elevated.hex }}",
+    "osd": "{{ .colors.elevated.hex }}",
+    "icons": "{{ .colors.subtext.hex }}",
+    "popupbg": "{{ .colors.surface.hex }}",
+    "darkoverlay": "{{ .colors.scrim.hex }}"
+}
