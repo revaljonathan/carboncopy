@@ -3,18 +3,18 @@ layout {
 
 	focus-ring {
 		active-color "#fcbdd8"
-		inactive-color "#24282e"
+		inactive-color "#242832"
 		urgent-color   "#fcbdd8"
 	}
 	tab-indicator {
 		active-color "#fcbdd8"
-		inactive-color "#24282e"
+		inactive-color "#242832"
 		urgent-color   "#fcbdd8"
 	}
 
 	border {
 		active-color "#fcbdd8"
-		inactive-color "#343a40"
+		inactive-color "#2c313e"
 		urgent-color   "#fcbdd8"
 	}
 	insert-hint {

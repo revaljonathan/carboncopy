@@ -11,10 +11,10 @@ gui:
       - 'yellow'
 
     inactiveBorderColor:
-      - '#343a40'
+      - '#2c313e'
 
     selectedLineBgColor:
-      - '#343a40'
+      - '#2c313e'
 
     selectedLineFgColor:
       - bold
