@@ -1,6 +1,6 @@
 @-moz-document url-prefix("about:") {
 	body {
-		background-color: #15171d !important;
+		background-color: #191c23 !important;
 		color: #d3dae6 !important;
 	}
 
@@ -10,7 +10,7 @@
 
 	button:hover, .button:hover {
 		background-color: #fcbdd8 !important;
-		color: #15171d !important;
+		color: #191c23 !important;
 	}
 
 	* {
@@ -56,7 +56,7 @@
 		--color-gray-65: #1f1f1f !important;
 		--color-gray-70: #1b1b1b !important;
 		--color-gray-75: #181818 !important;
-		--color-gray-80: #15171d !important;
+		--color-gray-80: #191c23 !important;
 		--color-gray-85: #141414 !important;
 		--color-gray-90: #121212 !important;
 		--color-green-0:  #a7d5ae !important;
@@ -145,7 +145,7 @@
 		--background-color-box:					#24282e !important;
 		--background-color-box-info:			#24282e !important;
 		--background-color-information:		    #343a40 !important;
-		--background-color-canvas:				#15171d !important;
+		--background-color-canvas:				#191c23 !important;
 		--border-color:							#343a40 !important;
 		--border-color-deemphasized:			#343a40 !important;
 		--button-background-color-muted:		#343a40 !important;
