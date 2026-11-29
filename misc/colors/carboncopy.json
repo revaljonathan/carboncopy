@@ -1,5 +1,5 @@
 {
-    "basalt":       "#1a1d22",
+    "basalt":       "#1b1d21",
     "charcoal-1":   "#191c23",
     "charcoal-2":   "#242832",
     "charcoal-3":   "#2c313e",
@@ -21,7 +21,7 @@
     "cyan":         "#94e0e0",
 
     "auxiliary": {
-        "scrim":      "#1a1d22"
+        "scrim":      "#1b1d21"
     },
     "background": {
         "base":       "#191c23",
