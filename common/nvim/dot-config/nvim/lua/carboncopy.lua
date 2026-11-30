@@ -1,6 +1,6 @@
 local M                   = {}
 
-M.bg                      = "#191c23"
+M.bg                      = "#1a1c23"
 M.fg                      = "#d3dae6"
 
 M.primary                 = "#fcbdd8"

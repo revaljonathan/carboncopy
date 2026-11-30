@@ -1,5 +1,5 @@
 layout {
-	background-color "#191c23"
+	background-color "#1a1c23"
 
 	focus-ring {
 		active-color "#fcbdd8"
@@ -22,7 +22,7 @@ layout {
 	}
 }
 overview {
-	backdrop-color "#191c23"
+	backdrop-color "#1a1c23"
 }
 
 recent-windows {

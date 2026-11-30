@@ -6,16 +6,16 @@ clock
 timestr=%H:%M:%S
 datestr=%a, %b %e
 
-color=191c23ff
+color=1a1c23ff
 bs-hl-color=f88389ff
 caps-lock-bs-hl-color=f88389
 caps-lock-key-hl-color=99befa
 
-inside-color=191c23
-inside-clear-color=191c23
-inside-caps-lock-color=191c23
-inside-ver-color=191c23
-inside-wrong-color=191c23
+inside-color=1a1c23
+inside-clear-color=1a1c23
+inside-caps-lock-color=1a1c23
+inside-ver-color=1a1c23
+inside-wrong-color=1a1c23
 
 key-hl-color=99befa
 
