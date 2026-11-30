@@ -21,6 +21,7 @@ alias gc='git commit -m'
 alias gp='git push'
 
 alias ksh='kitty +kitten ssh'
+alias icat='kitty +icat'
 
 alias vim='nvim'
 alias nv='nvim'
