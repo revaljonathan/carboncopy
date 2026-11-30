@@ -20,6 +20,7 @@ alias ga='git add'
 alias gc='git commit -m'
 alias gp='git push'
 
+alias ksh='kitty +kitten ssh'
 
 alias vim='nvim'
 alias nv='nvim'
@@ -27,7 +28,6 @@ alias nv='nvim'
 alias see='bat'
 alias clipwipe='rm ~/.cache/cliphist/db'
 alias zat='zathura'
-
 
 alias docs='cd Documents'
 alias rice='cd Rice'
