@@ -5,7 +5,7 @@ local function setup_bufferline()
         highlights = {
             fill               = { bg = "NONE" },
             background         = { bg = cc.bg, fg = cc.fg },
-            buffer_selected    = { fg = cc.bg, bg = cc.primary, bold = false, italic = false },
+            buffer_selected    = { fg = cc.bg, bg = cc.primary, bold = false, italic = true },
             buffer_visible     = { bg = cc.bg, fg = cc.secondary },
             separator          = { fg = cc.bg, bg = cc.bg },
             separator_selected = { fg = cc.bg, bg = cc.primary },
