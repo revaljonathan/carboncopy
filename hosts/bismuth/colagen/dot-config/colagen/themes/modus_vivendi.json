@@ -1,0 +1,23 @@
+{
+  "scrim": "#000000",
+  "base": "#000000",
+  "surface": "#1e1e1e",
+  "elevated": "#303030",
+  "border": {
+    "base": "#535353",
+    "surface": "#646464"
+  },
+  "text": {
+    "dim": "#989898",
+    "subtext": "#c6daff",
+    "main": "#ffffff",
+    "bright": "#ffffff"
+  },
+  "primary": "#2fafff",
+  "secondary": "#b6a0ff",
+  "tertiary": "#db7b5f",
+  "error": "#ff5f59",
+  "warning": "#d0bc00",
+  "success": "#44bc44",
+  "special": "#00d3d0"
+}
