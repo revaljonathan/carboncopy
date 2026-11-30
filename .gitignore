@@ -9,3 +9,5 @@ common/cava/dot-config/cava/themes/matugen
 tmux/dot-config/tmux/tmux-colors.conf
 /common/cava/dot-config/cava
 /hosts/bismuth/btop/dot-config/btop/themes
+/hosts/gallium/btop/dot-config/btop/btop.conf
+/hosts/bismuth/btop/dot-config/btop/btop.conf
