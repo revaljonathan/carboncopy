@@ -14,7 +14,7 @@ layout {
     }
 
     border {
-        active-color   "{{ .colors.secondary.hex }}"
+        active-color   "{{ .colors.ansi.blue.hex }}"
         inactive-color "{{ .colors.surface.hex }}e6"
         urgent-color   "{{ .colors.error.hex }}"
     }
