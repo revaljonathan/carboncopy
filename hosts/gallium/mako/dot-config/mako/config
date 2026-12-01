@@ -30,10 +30,10 @@ on-touch=invoke-default-action
 
 layer=top
 format=<span foreground='#8a8e9a'>%a</span>\n<b>%s</b>\n<span>%b</span>
-background-color=#242832
+background-color=#262930
 text-color=#d3dae6
 border-color=#50545c
-progress-color=over #242832
+progress-color=over #262930
 
 [urgency=high]
 border-color=#f88389    

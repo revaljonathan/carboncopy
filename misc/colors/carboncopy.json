@@ -1,8 +1,8 @@
 {
-    "basalt":       "#1c1d21",
-    "charcoal-1":   "#1a1c23",
-    "charcoal-2":   "#242832",
-    "charcoal-3":   "#2c313e",
+    "basalt":       "#111317",
+    "charcoal-1":   "#171a20",
+    "charcoal-2":   "#262930",
+    "charcoal-3":   "#31353f",
 
     "silver-1":     "#50545c",
     "silver-2":     "#6c717b",
@@ -21,12 +21,12 @@
     "cyan":         "#94e0e0",
 
     "auxiliary": {
-        "scrim":      "#1c1d21"
+        "scrim":      "#111317"
     },
     "background": {
-        "base":       "#1a1c23",
-        "surface":    "#242832",
-        "elevated":   "#2c313e"
+        "base":       "#171a20",
+        "surface":    "#262930",
+        "elevated":   "#31353f"
     },
     "border": {
         "base":       "#50545c",

@@ -1,6 +1,6 @@
 @-moz-document url-prefix("about:") {
 	body {
-		background-color: #1a1c23 !important;
+		background-color: #171a20 !important;
 		color: #d3dae6 !important;
 	}
 
@@ -10,7 +10,7 @@
 
 	button:hover, .button:hover {
 		background-color: #fcbdd8 !important;
-		color: #1a1c23 !important;
+		color: #171a20 !important;
 	}
 
 	* {
@@ -50,13 +50,13 @@
 		--color-gray-35: #5a5a5a !important;
 		--color-gray-40: #50545c !important;
 		--color-gray-45: #454545 !important;
-		--color-gray-50: #2c313e !important;
+		--color-gray-50: #31353f !important;
 		--color-gray-55: #2f2f2f !important;
-		--color-gray-60: #242832 !important;
+		--color-gray-60: #262930 !important;
 		--color-gray-65: #1f1f1f !important;
 		--color-gray-70: #1b1b1b !important;
 		--color-gray-75: #181818 !important;
-		--color-gray-80: #1a1c23 !important;
+		--color-gray-80: #171a20 !important;
 		--color-gray-85: #141414 !important;
 		--color-gray-90: #121212 !important;
 		--color-green-0:  #a7d5ae !important;
@@ -142,16 +142,16 @@
 	}
 
 	* {
-		--background-color-box:					#242832 !important;
-		--background-color-box-info:			#242832 !important;
-		--background-color-information:		    #2c313e !important;
-		--background-color-canvas:				#1a1c23 !important;
-		--border-color:							#2c313e !important;
-		--border-color-deemphasized:			#2c313e !important;
-		--button-background-color-muted:		#2c313e !important;
+		--background-color-box:					#262930 !important;
+		--background-color-box-info:			#262930 !important;
+		--background-color-information:		    #31353f !important;
+		--background-color-canvas:				#171a20 !important;
+		--border-color:							#31353f !important;
+		--border-color-deemphasized:			#31353f !important;
+		--button-background-color-muted:		#31353f !important;
 		--button-text-color-ghost-disabled:		#6c717b !important;
 		--button-border:						2px solid var(--border-color) !important;
-		--table-row-background-color-alternate:	#242832 !important;
+		--table-row-background-color-alternate:	#262930 !important;
 		--text-color-accent-primary-selected:	var(--text-color) !important;
 	}
 

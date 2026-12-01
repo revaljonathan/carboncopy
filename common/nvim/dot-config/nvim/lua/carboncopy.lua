@@ -1,6 +1,6 @@
 local M                   = {}
 
-M.bg                      = "#1a1c23"
+M.bg                      = "#171a20"
 M.fg                      = "#d3dae6"
 
 M.primary                 = "#fcbdd8"
@@ -8,19 +8,19 @@ M.secondary               = "#94e0e0"
 M.tertiary                = "#d5bdff"
 M.error                   = "#f88389"
 
-M.cursorline_bg           = "#2c313e"
-M.darker                  = "#242832"
+M.cursorline_bg           = "#31353f"
+M.darker                  = "#262930"
 M.cursorline_fg           = "#8a8e9a"
 
 M.linenr                  = "#50545c"
 
-M.visual_bg               = "#2c313e"
+M.visual_bg               = "#31353f"
 M.visual_fg               = "#d3dae6"
 
-M.telescope_border        = "#2c313e"
+M.telescope_border        = "#31353f"
 M.telescope_prompt_border = "#99befa"
 M.telescope_prompt_title  = "#99befa"
-M.telescope_selection_bg  = "#2c313e"
+M.telescope_selection_bg  = "#31353f"
 M.telescope_selection_fg  = "#d3dae6"
 
 M.tree_folder             = "#99befa"

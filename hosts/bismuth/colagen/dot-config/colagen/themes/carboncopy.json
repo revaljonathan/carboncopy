@@ -1,8 +1,8 @@
 {
-  "scrim": "#1c1d21",
-  "base": "#1a1c23",
-  "surface": "#242832",
-  "elevated": "#2c313e",
+  "scrim": "#111317",
+  "base": "#171a20",
+  "surface": "#262930",
+  "elevated": "#31353f",
   "border": {
     "base": "#50545c",
     "surface": "#6c717b"
