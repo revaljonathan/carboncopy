@@ -51,9 +51,9 @@ theme[free_mid]="{{ .colors.secondary.hex }}"
 theme[free_end]="{{ .colors.special.hex }}"
 
 # Mem/Disk cached meter
-theme[cached_start]="{{ .colors.elevated.hex }}"
-theme[cached_mid]="{{ .colors.secondary.hex }}"
-theme[cached_end]="{{ .colors.special.hex }}"
+theme[cached_start]="{{ .colors.subtext.hex }}"
+theme[cached_mid]="{{ .colors.main.hex }}"
+theme[cached_end]="{{ .colors.primary.hex }}"
 
 # Mem/Disk available meter
 theme[available_start]="{{ .colors.dim.hex }}"

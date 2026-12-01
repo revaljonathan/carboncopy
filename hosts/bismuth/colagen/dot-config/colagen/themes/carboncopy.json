@@ -19,5 +19,9 @@
   "error": "#f88389",
   "warning": "#f9ba8d",
   "success": "#a7d5ae",
-  "special": "#94e0e0"
+  "special": "#94e0e0",
+  "ansi": {
+    "blue": "#99befa",
+    "magenta": "#d5bdff"
+  }
 }
