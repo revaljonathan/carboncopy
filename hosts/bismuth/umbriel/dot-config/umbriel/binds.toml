@@ -1,0 +1,188 @@
+# Keybinds (converted from niri/binds.kdl + Umbriel specialties)
+# Defining [keybinds] replaces Umbriel's built-in bind set.
+
+[keybinds]
+
+# === Overview, Tabs & Window Basics ===
+"Mod+W" = { action = "overview-toggle", repeat = false }
+"Mod+Shift+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+o" = "workspace-set-layout toggle scrolling dwindle"
+
+# === Quickshell IPC ===
+"Mod+D" = "spawn quickshell ipc call launcher toggle"
+"Mod+V" = "spawn quickshell ipc call clipboard toggle"
+"Mod+Space" = "spawn quickshell ipc call master toggle"
+"Mod+Shift+F23" = "spawn sh -c 'pkill quickshell; QS_NO_RELOAD_POPUP=1 quickshell --daemonize'"
+"Mod+A" = "spawn quickshell ipc call dashboard toggle"
+"Mod+Alt+L" = "spawn quickshell ipc call lockscreen lock"
+"Mod+G" = "spawn quickshell ipc call calculator toggle"
+"Mod+E" = "spawn quickshell ipc call emoji toggle"
+"Mod+Shift+D" = "spawn quickshell ipc call notifications dnd_toggle"
+"Mod+S" = "spawn quickshell ipc call browse toggle"
+"Mod+P" = "spawn quickshell ipc call powermenu toggle"
+"Mod+Escape" = "spawn quickshell ipc call monitor toggle"
+"Mod+Z" = "spawn quickshell ipc call wall toggle"
+"Mod+B" = "spawn quickshell ipc call bar toggleOrientation"
+
+# === Launchers, Menus & Custom Scripts ===
+"Mod+N" = "spawn kitty -e yazi ~/Documents/note"
+"Mod+Shift+S" = "spawn ~/.local/bin/caf.sh"
+"Mod+Shift+Z" = "spawn ~/.local/bin/rng.sh"
+
+# === Focus Navigation ===
+"Mod+Left" = "window-focus-left"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Right" = "window-focus-right"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+
+# Boundary focus
+"Mod+Home" = "column-focus-first"
+"Mod+End" = "column-focus-last"
+
+# Focus output (monitor)
+"Mod+Ctrl+Left" = "output-focus-left"
+"Mod+Ctrl+Down" = "output-focus-down"
+"Mod+Ctrl+Up" = "output-focus-up"
+"Mod+Ctrl+Right" = "output-focus-right"
+"Mod+Ctrl+H" = "output-focus-left"
+"Mod+Ctrl+J" = "output-focus-down"
+"Mod+Ctrl+K" = "output-focus-up"
+"Mod+Ctrl+L" = "output-focus-right"
+
+# === Move Within Workspace ===
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Down" = "window-move-down"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
+
+# Move to first/last
+"Mod+Ctrl+Home" = "column-move-to-first"
+"Mod+Ctrl+End" = "column-move-to-last"
+
+# Move column to output (monitor)
+"Mod+Shift+Ctrl+Left" = "column-move-to-output-left"
+"Mod+Shift+Ctrl+Down" = "column-move-to-output-down"
+"Mod+Shift+Ctrl+Up" = "column-move-to-output-up"
+"Mod+Shift+Ctrl+Right" = "column-move-to-output-right"
+"Mod+Shift+Ctrl+H" = "column-move-to-output-left"
+"Mod+Shift+Ctrl+J" = "column-move-to-output-down"
+"Mod+Shift+Ctrl+K" = "column-move-to-output-up"
+"Mod+Shift+Ctrl+L" = "column-move-to-output-right"
+
+# === Workspace Management ===
+"Mod+Page_Down" = "workspace-next"
+"Mod+Page_Up" = "workspace-previous"
+"Mod+U" = "workspace-next"
+"Mod+I" = "workspace-previous"
+
+# Move column to workspace
+"Mod+Ctrl+Page_Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Page_Up" = "column-move-to-workspace-previous"
+"Mod+Ctrl+U" = "column-move-to-workspace-next"
+"Mod+Ctrl+I" = "column-move-to-workspace-previous"
+
+# Move workspace itself
+"Mod+Shift+Page_Down" = "workspace-move-down"
+"Mod+Shift+Page_Up" = "workspace-move-up"
+"Mod+Shift+U" = "workspace-move-down"
+"Mod+Shift+I" = "workspace-move-up"
+
+# Direct Workspace Selection (1-9)
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+
+# Move Column to Workspace (1-9)
+"Mod+Shift+1" = "column-move-to-workspace 1"
+"Mod+Shift+2" = "column-move-to-workspace 2"
+"Mod+Shift+3" = "column-move-to-workspace 3"
+"Mod+Shift+4" = "column-move-to-workspace 4"
+"Mod+Shift+5" = "column-move-to-workspace 5"
+"Mod+Shift+6" = "column-move-to-workspace 6"
+"Mod+Shift+7" = "column-move-to-workspace 7"
+"Mod+Shift+8" = "column-move-to-workspace 8"
+"Mod+Shift+9" = "column-move-to-workspace 9"
+
+# === Consume / Expel & Sizing ===
+"Mod+BracketLeft" = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-secondary-extent"
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
+
+"Mod+Minus" = "window-modify-primary-extent -0.05"
+"Mod+Equal" = "window-modify-primary-extent +0.05"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.05"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.05"
+
+# === Mouse Wheel Bindings ===
+"Mod+Alt+WheelDown" = { action = "workspace-next", cooldown_ms = 50 }
+"Mod+Alt+WheelUp" = { action = "workspace-previous", cooldown_ms = 50 }
+"Mod+Shift+Alt+WheelDown" = { action = "column-move-to-workspace-next", cooldown_ms = 50 }
+"Mod+Shift+Alt+WheelUp" = { action = "column-move-to-workspace-previous", cooldown_ms = 50 }
+
+"Mod+WheelDown" = { action = "window-focus-right", cooldown_ms = 50 }
+"Mod+WheelUp" = { action = "window-focus-left", cooldown_ms = 50 }
+"Mod+Shift+WheelDown" = { action = "column-move-right", cooldown_ms = 50 }
+"Mod+Shift+WheelUp" = { action = "column-move-left", cooldown_ms = 50 }
+
+"Mod+Ctrl+WheelDown" = "window-modify-primary-extent -0.05"
+"Mod+Ctrl+WheelUp" = "window-modify-primary-extent +0.05"
+
+# === Audio, Brightness & Media Keys ===
+"XF86AudioPlay" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
+"XF86AudioStop" = { action = "spawn playerctl stop", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn playerctl previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn playerctl next", allow_when_locked = true }
+
+"XF86AudioRaiseVolume" = { action = "spawn ~/.local/bin/dunstvol.sh up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn ~/.local/bin/dunstvol.sh down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn ~/.local/bin/dunstvol.sh mute", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = "spawn ~/.local/bin/dunstback.sh up"
+"XF86MonBrightnessDown" = "spawn ~/.local/bin/dunstback.sh down"
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
+
+# === Screenshots & Color Picker ===
+"Print" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim -g \"$(slurp)\" ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
+"Ctrl+Print" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
+"Mod+X" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim -g \"$(slurp)\" ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
+"Mod+Shift+X" = "spawn sh -c 'grim -g \"$(slurp)\" - | swappy -f -'"
+"Mod+Shift+Q" = "spawn sh -c 'hyprpicker | wl-copy'"
+
+# === Umbriel Specialties (non-overlapping) ===
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Ctrl+R" = { action = "config-reload", repeat = false }
+"Mod+F1" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+Grave" = "window-focus-last"
+"Mod+Tab" = "window-focus-next"
+"Mod+Shift+Tab" = "window-focus-previous"
+"Mod+Alt+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+Alt+Right" = "column-focus-tab-next"
+"Mod+Alt+Left" = "column-focus-tab-previous"
+"Mod+Alt+Space" = "scratchpad-toggle"
+"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+Alt+Tab" = "scratchpad-focus-next"
+# "Mod+Shift+E" = "session-quit"

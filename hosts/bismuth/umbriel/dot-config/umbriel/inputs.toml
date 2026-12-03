@@ -1,0 +1,25 @@
+# Input, cursor, and hot-corner settings (converted from niri/inputs.kdl & layout.kdl)
+
+[input.keyboard]
+options = "caps:escape"
+numlock_toggle = true
+repeat_delay = 300
+repeat_rate = 50
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+sensitivity = 0.2
+
+[input.mouse]
+
+[input.focus]
+follows_mouse = "sloppy"
+follows_mouse_max_scroll = 1.0
+
+[input.cursor]
+theme = "Bibata-Material-Noir-Light"
+size = 26
+
+[hot_corners.top_left]
+enabled = false

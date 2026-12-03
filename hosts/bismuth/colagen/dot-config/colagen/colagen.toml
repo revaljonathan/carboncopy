@@ -11,6 +11,10 @@ output = "~/.config/quickshell/Colors.json"
 template = "~/.config/colagen/templates/neovim.lua"
 output = "~/.cache/colagen/nvim.lua"
 
+[templates.umbriel]
+template = "~/.config/colagen/templates/umbriel.toml"
+output = "~/.config/umbriel/colors.toml"
+
 [templates.niri]
 template = "~/.config/colagen/templates/niri.kdl"
 output = "~/.config/niri/colors.kdl"

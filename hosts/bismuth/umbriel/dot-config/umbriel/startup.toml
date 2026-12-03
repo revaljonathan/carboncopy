@@ -1,0 +1,15 @@
+# Startup applications (converted from niri/startup.kdl)
+# Note: xwayland-satellite is omitted because Umbriel has built-in XWayland support.
+
+[general]
+autostart = [
+    "awww-daemon",
+    "sh -c 'awww-daemon \"$(cat \"$HOME/.config/wallpaper\")\"'",
+    "gammastep -l -6.2:106.8 -t 5500:3500",
+    "~/.local/bin/sleep.sh",
+    "~/.local/bin/caf.sh",
+    "~/.local/bin/media.sh",
+    "wl-paste --type text --watch cliphist store",
+    "wl-paste --type image --watch cliphist store",
+    "QS_NO_RELOAD_POPUP=1 quickshell --daemonize",
+]

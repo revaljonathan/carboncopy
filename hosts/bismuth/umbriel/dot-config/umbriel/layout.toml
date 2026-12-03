@@ -1,0 +1,88 @@
+[appearance]
+prefer_no_csd = true
+border_width = 2
+corner_radius = 0
+
+[appearance.blur]
+enabled = true
+passes = 3
+radius = 6
+noise = 0.013
+saturation = 1.6
+
+[appearance.shadow]
+enabled = true
+softness = 40
+offset_x = 0
+offset_y = 0
+
+[layout]
+mode = "scrolling"
+gap = 6
+extent_presets = [0.25, 0.5, 0.75]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "never"
+
+[overview]
+zoom = 0.3
+
+[animation]
+enabled = true
+duration_ms = 220
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.windows_in]
+enabled = true
+style = "slide"
+duration_ms = 220
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.windows_out]
+enabled = true
+style = "slide"
+duration_ms = 180
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.windows_move]
+enabled = true
+duration_ms = 220
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.windows_resize]
+enabled = true
+duration_ms = 220
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.windows_opacity]
+enabled = true
+duration_ms = 10
+curve = "easeout"
+
+[animation.workspaces]
+enabled = true
+style = "slide"
+duration_ms = 240
+curve = "0.16,1.0,0.3,1.0"
+
+[animation.overview]
+enabled = true
+duration_ms = 220
+curve = "0.16,1.0,0.3,1.0"
+workspace_curve = "0.16,1.0,0.3,1.0"
+
+[animation.scratchpad]
+enabled = true
+duration_ms = 200
+curve = "0.16,1.0,0.3,1.0"
+dim = 0.8
+blur = false
+
+[animation.border]
+enabled = true
+duration_ms = 180
+curve = "easeout"
+
+[animation.windows_drag]
+physics = false
