@@ -1,7 +1,7 @@
 [colors]
 primary = "{{ .colors.primary.hex }}"
 on_primary = "{{ .colors.base.hex }}"
-primary_container = "{{ .colors.primary.hex }}"
+primary_container = "{{ .colors.primary.hex }}33"
 on_primary_container = "{{ .colors.base.hex }}"
 
 secondary = "{{ .colors.secondary.hex }}"
