@@ -12,3 +12,4 @@ tmux/dot-config/tmux/tmux-colors.conf
 /hosts/gallium/btop/dot-config/btop/btop.conf
 /hosts/bismuth/btop/dot-config/btop/btop.conf
 /hosts/gallium/waybar/dot-config/waybar/colagen.css
+/hosts/bismuth/umbriel/dot-config/umbriel/colors.toml
