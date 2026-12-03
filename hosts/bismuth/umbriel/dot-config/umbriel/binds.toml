@@ -30,7 +30,6 @@
 # === Launchers, Menus & Custom Scripts ===
 "Mod+N" = "spawn kitty -e yazi ~/Documents/note"
 "Mod+Shift+S" = "spawn ~/.local/bin/caf.sh"
-"Mod+Shift+Z" = "spawn ~/.local/bin/rng.sh"
 
 # === Focus Navigation ===
 "Mod+Left" = "window-focus-left"

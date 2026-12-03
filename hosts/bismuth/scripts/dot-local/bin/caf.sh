@@ -4,6 +4,15 @@ set -euo pipefail
 STATE_FILE="${XDG_RUNTIME_DIR:-/tmp}/caffeine.state"
 LOCKER="quickshell ipc call lockscreen lock"
 
+# Pick the running compositor's display-power command.
+if pgrep -x umbriel >/dev/null 2>&1; then
+    DISPLAY_OFF="umbriel msg dpms-off"
+    DISPLAY_ON="umbriel msg dpms-on"
+else
+    DISPLAY_OFF="niri msg action power-off-monitors"
+    DISPLAY_ON="niri msg action power-on-monitors"
+fi
+
 stop_idle() {
     if pgrep -x swayidle >/dev/null 2>&1; then
         pkill -x swayidle 2>/dev/null || true
@@ -25,8 +34,8 @@ start_sleep() {
     setsid -f swayidle -w \
         timeout 150 'brightnessctl -s set 5%' \
         resume 'brightnessctl -r' \
-        timeout 300 'niri msg action power-off-monitors' \
-        resume 'niri msg action power-on-monitors' \
+        timeout 300 "$DISPLAY_OFF" \
+        resume "$DISPLAY_ON" \
         timeout 600 'systemctl suspend' \
         before-sleep "$LOCKER" \
         </dev/null >/dev/null 2>&1
@@ -39,8 +48,8 @@ start_caffed() {
     setsid -f swayidle -w \
         timeout 240 'brightnessctl -s set 5%' \
         resume 'brightnessctl -r' \
-        timeout 450 'niri msg action power-off-monitors' \
-        resume 'niri msg action power-on-monitors' \
+        timeout 450 "$DISPLAY_OFF" \
+        resume "$DISPLAY_ON" \
         timeout 600 "$LOCKER" \
         before-sleep "$LOCKER" \
         </dev/null >/dev/null 2>&1
