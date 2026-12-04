@@ -6,7 +6,6 @@ autostart = [
     "awww-daemon",
     "sh -c 'awww-daemon \"$(cat \"$HOME/.config/wallpaper\")\"'",
     "gammastep -l -6.2:106.8 -t 5500:3500",
-    "~/.local/bin/sleep.sh",
     "~/.local/bin/caf.sh",
     "~/.local/bin/media.sh",
     "wl-paste --type text --watch cliphist store",

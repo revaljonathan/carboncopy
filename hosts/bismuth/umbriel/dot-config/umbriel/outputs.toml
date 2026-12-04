@@ -1,32 +1,9 @@
 # Outputs and workspaces (converted from niri/outputs.kdl)
 
-[[workspace]]
-index = 1
-
-[[workspace]]
-index = 2
-
-[[workspace]]
-index = 3
-
-[[workspace]]
-index = 4
-
-[[workspace]]
-index = 5
-
-[[workspace]]
-index = 6
-
-[[workspace]]
-index = 7
-
-[[workspace]]
-index = 8
-
 [output."eDP-1"]
 mode = "1920x1200@165.000"
 scale = 1.0
 transform = "normal"
 vrr = "always"
 position = [0, 0]
+workspaces = 9

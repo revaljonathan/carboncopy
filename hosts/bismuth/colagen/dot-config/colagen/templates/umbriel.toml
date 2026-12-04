@@ -5,7 +5,7 @@ background = "{{ .colors.base.hex }}ff"
 accent_primary = "{{ .colors.ansi.blue.hex }}ff"
 accent_secondary = "{{ .colors.primary.hex }}ff"
 error = "{{ .colors.error.hex }}ff"
-insert_hint = "{{ .colors.primary.hex }}80"
+insert_hint = "{{ .colors.main.hex }}80"
 shadow = "{{ .colors.scrim.hex }}ff"
 
 [colors.border]
@@ -13,5 +13,5 @@ focused = "{{ .colors.ansi.blue.hex }}ff"
 unfocused = "{{ .colors.surface.hex }}e6"
 
 [colors.overview]
-background_tint = "{{ .colors.base.hex }}ff"
-badge = "{{ .colors.primary.hex }}ff"
+background_tint = "{{ .colors.base.hex }}33"
+badge = "{{ .colors.primary.hex }}00"

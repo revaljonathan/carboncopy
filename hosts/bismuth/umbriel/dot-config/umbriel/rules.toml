@@ -34,7 +34,7 @@ default_floating = false
 [[window_rule]]
 match.title = "[Aa]rknights"
 default_floating = false
-default_fullscreen = true
+default_maximize = true
 
 [[window_rule]]
 match.title = "Helium"

@@ -26,63 +26,47 @@ default_extent_fraction = 0.5
 center_focused = "never"
 
 [overview]
+workspace_wallpaper = false
+background_blur = true
 zoom = 0.3
 
 [animation]
 enabled = true
-duration_ms = 220
-curve = "0.16,1.0,0.3,1.0"
+
+[animation.beziers]
+niri_open = [0.22, 1.0, 0.36, 1.0]
+niri_close = [0.32, 0.0, 0.67, 0.0]
+
+[animation.springs.ws]
+damping = 1.0
+stiffness = 1500.0
+
+[animation.springs.move]
+damping = 1.0
+stiffness = 1500.0
+
+[animation.springs.overview]
+damping = 1.0
+stiffness = 1500.0
 
 [animation.windows_in]
-enabled = true
-style = "slide"
-duration_ms = 220
-curve = "0.16,1.0,0.3,1.0"
+style = "popin"
+scale = 0.96
+curve = "niri_open"
+duration_ms = 180
 
 [animation.windows_out]
-enabled = true
-style = "slide"
+style = "popin"
+scale = 0.96
+curve = "niri_close"
 duration_ms = 180
-curve = "0.16,1.0,0.3,1.0"
 
 [animation.windows_move]
-enabled = true
-duration_ms = 220
-curve = "0.16,1.0,0.3,1.0"
-
-[animation.windows_resize]
-enabled = true
-duration_ms = 220
-curve = "0.16,1.0,0.3,1.0"
-
-[animation.windows_opacity]
-enabled = true
-duration_ms = 10
-curve = "easeout"
+curve = "move"
 
 [animation.workspaces]
-enabled = true
 style = "slide"
-duration_ms = 240
-curve = "0.16,1.0,0.3,1.0"
+curve = "ws"
 
 [animation.overview]
-enabled = true
-duration_ms = 220
-curve = "0.16,1.0,0.3,1.0"
-workspace_curve = "0.16,1.0,0.3,1.0"
-
-[animation.scratchpad]
-enabled = true
-duration_ms = 200
-curve = "0.16,1.0,0.3,1.0"
-dim = 0.8
-blur = false
-
-[animation.border]
-enabled = true
-duration_ms = 180
-curve = "easeout"
-
-[animation.windows_drag]
-physics = false
+curve = "overview"

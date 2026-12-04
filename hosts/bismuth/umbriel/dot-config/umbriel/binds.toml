@@ -166,8 +166,8 @@
 # === Screenshots & Color Picker ===
 "Print" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim -g \"$(slurp)\" ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
 "Ctrl+Print" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
-"Mod+X" = "spawn sh -c 'mkdir -p ~/Pictures/ss && grim -g \"$(slurp)\" ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M).png'"
-"Mod+Shift+X" = "spawn sh -c 'grim -g \"$(slurp)\" - | swappy -f -'"
+"Mod+X" = "spawn sh -c 'grim -g \"$(slurp)\" - | wl-copy'"
+"Mod+Shift+X" = "spawn sh -c 'grim -g \"$(slurp)\" - | swappy -f - -o ~/Pictures/ss/$(date +%d-%m-%Y_%H:%M:%S).png'"
 "Mod+Shift+Q" = "spawn sh -c 'hyprpicker | wl-copy'"
 
 # === Umbriel Specialties (non-overlapping) ===
@@ -180,8 +180,7 @@
 "Mod+Alt+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+Alt+Right" = "column-focus-tab-next"
 "Mod+Alt+Left" = "column-focus-tab-previous"
-"Mod+Alt+Space" = "scratchpad-toggle"
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
+"Mod+C" = "scratchpad-toggle"
+"Mod+Shift+C" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+Ctrl+C" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Alt+Tab" = "scratchpad-focus-next"
-# "Mod+Shift+E" = "session-quit"
