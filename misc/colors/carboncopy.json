@@ -15,7 +15,7 @@
     "pink":         "#fcbdd8",
     "red":          "#f88389",
     "green":        "#a7d5ae",
-    "peach":        "#f9ba8d",
+    "peach":        "#f8b17f",
     "blue":         "#99befa",
     "purple":       "#d5bdff",
     "cyan":         "#94e0e0",
@@ -46,7 +46,7 @@
     },
     "state": {
         "error":      "#f88389",
-        "warning":    "#f9ba8d",
+        "warning":    "#f8b17f",
         "success":    "#a7d5ae"
     }
 }

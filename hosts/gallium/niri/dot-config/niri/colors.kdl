@@ -18,7 +18,7 @@ layout {
 		urgent-color   "#fcbdd8"
 	}
 	insert-hint {
-		color "#f9ba8d"
+		color "#f8b17f"
 	}
 }
 overview {
