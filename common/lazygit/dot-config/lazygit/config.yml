@@ -9,14 +9,11 @@ gui:
   theme:
     activeBorderColor:
       - 'yellow'
-
     inactiveBorderColor:
       - 'black'
-
     selectedLineBgColor:
-      - 'black'
-
+      - 'blue'
     selectedLineFgColor:
-      - bold
+      - 'black'
     optionsTextColor:
       - 'white' 
