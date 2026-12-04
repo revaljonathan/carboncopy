@@ -13,11 +13,11 @@
     "main": "#d3dae6",
     "bright": "#f2f4f8"
   },
-  "primary": "#f9ba8d",
+  "primary": "#f8b17f",
   "secondary": "#99befa",
   "tertiary": "#fcbdd8",
   "error": "#f88389",
-  "warning": "#f9ba8d",
+  "warning": "#f8b17f",
   "success": "#a7d5ae",
   "special": "#94e0e0",
   "ansi": {
