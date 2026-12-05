@@ -10,7 +10,7 @@ M.error                   = "#f88389"
 
 M.cursorline_bg           = "#31353f"
 M.darker                  = "#262930"
-M.cursorline_fg           = "#999eac"
+M.cursorline_fg           = "#8f95a4"
 
 M.linenr                  = "#414650"
 

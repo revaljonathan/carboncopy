@@ -29,7 +29,7 @@ on-button-right=dismiss-all
 on-touch=invoke-default-action
 
 layer=top
-format=<span foreground='#999eac'>%a</span>\n<b>%s</b>\n<span>%b</span>
+format=<span foreground='#8f95a4'>%a</span>\n<b>%s</b>\n<span>%b</span>
 background-color=#262930
 text-color=#d3dae6
 border-color=#414650
