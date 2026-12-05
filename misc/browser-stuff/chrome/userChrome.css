@@ -18,11 +18,11 @@ menupopup, panel {
   --panel-background: #31353f !important;
   --panel-color: #d3dae6 !important;
   --panel-border-radius: 0px !important;
-  --panel-border-color: #6c717b !important;
+  --panel-border-color: #565c68 !important;
 }
 
 menuitem:hover,
 menu:where([_moz-menuactive="true"]:not([disabled="true"])) {
-  background-color: #50545c !important;
+  background-color: #414650 !important;
   color: #f2f4f8 !important;
 }

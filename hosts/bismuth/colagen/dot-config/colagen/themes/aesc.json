@@ -4,11 +4,11 @@
   "surface": "#262930",
   "elevated": "#31353f",
   "border": {
-    "base": "#50545c",
-    "surface": "#6c717b"
+    "base": "#414650",
+    "surface": "#565c68"
   },
   "text": {
-    "dim": "#8a8e9a",
+    "dim": "#999eac",
     "subtext": "#b2bbca",
     "main": "#d3dae6",
     "bright": "#f2f4f8"

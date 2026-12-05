@@ -41,14 +41,14 @@
 		--color-cyan-80: #94e0e0 !important;
 		--color-cyan-90: #94e0e0 !important;
 		--color-gray-0:  #d3dae6 !important;
-		--color-gray-05: #8a8e9a !important;
-		--color-gray-10: #8a8e9a !important;
-		--color-gray-15: #8a8e9a !important;
-		--color-gray-20: #6c717b !important;
+		--color-gray-05: #999eac !important;
+		--color-gray-10: #999eac !important;
+		--color-gray-15: #999eac !important;
+		--color-gray-20: #565c68 !important;
 		--color-gray-25: #6f6f6f !important;
 		--color-gray-30: #636363 !important;
 		--color-gray-35: #5a5a5a !important;
-		--color-gray-40: #50545c !important;
+		--color-gray-40: #414650 !important;
 		--color-gray-45: #454545 !important;
 		--color-gray-50: #31353f !important;
 		--color-gray-55: #2f2f2f !important;
@@ -149,7 +149,7 @@
 		--border-color:							#31353f !important;
 		--border-color-deemphasized:			#31353f !important;
 		--button-background-color-muted:		#31353f !important;
-		--button-text-color-ghost-disabled:		#6c717b !important;
+		--button-text-color-ghost-disabled:		#565c68 !important;
 		--button-border:						2px solid var(--border-color) !important;
 		--table-row-background-color-alternate:	#262930 !important;
 		--text-color-accent-primary-selected:	var(--text-color) !important;
