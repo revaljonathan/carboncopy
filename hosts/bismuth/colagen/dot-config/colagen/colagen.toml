@@ -45,6 +45,10 @@ output = "~/.config/luciole/colors.toml"
 template = "~/.config/colagen/templates/zathura"
 output = "~/.config/zathura/zathurarc"
 
+[templates.vesktop]
+template = "~/.config/colagen/templates/vesktop.css"
+output = "~/.config/vesktop/themes/system24.css"
+
 [templates.qt5ct]
 template = "~/.config/colagen/templates/qtct.conf"
 output = "~/.config/qt5ct/colors/colagen.conf"
