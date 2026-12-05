@@ -24,5 +24,5 @@ menupopup, panel {
 menuitem:hover,
 menu:where([_moz-menuactive="true"]:not([disabled="true"])) {
   background-color: #414650 !important;
-  color: #f2f4f8 !important;
+  color: #f8f9fc !important;
 }
