@@ -1,8 +1,9 @@
 {
     "$schema": "https://github.com",
     "logo": {
-        "type": "auto",
-        "source": "~/.config/fastfetch/small.txt",
+        "type": "kitty-icat",
+        "source": "~/.config/fastfetch/party-gopher.gif",
+            "animationFrame": 0,
         "position": "left",
         "padding": {
             "top": 0,
@@ -66,7 +67,7 @@
         {
             "type": "uptime",
             "key": "Uptime: ",
-            "keyColor": "@200"
+            "keyColor": "red"
         }
     ]
 }
