@@ -98,6 +98,24 @@
     # wifi                  # wifi speed
     # example               # example user-defined segment (see prompt_example function below)
   )
+# List all the version segments you use
+local lang_segments=(
+  dotnet_version
+  go_version
+  java_version
+  lua_version
+  node_version
+  perl_version
+  php_version
+  python_version
+  ruby_version
+  rust_version
+)
+
+# Add "v" before every version number in the list
+for seg in $lang_segments; do
+  typeset -g "POWERLEVEL9K_${(U)seg}_CONTENT_EXPANSION"='v${P9K_CONTENT}'
+done
 
   # Defines character set used by powerlevel10k. It's best to let `p10k configure` set it for you.
   typeset -g POWERLEVEL9K_MODE=ascii
@@ -479,8 +497,8 @@
   # Custom icon.
   typeset -g POWERLEVEL9K_VCS_VISUAL_IDENTIFIER_EXPANSION=
   # Custom prefix.
-  typeset -g POWERLEVEL9K_VCS_PREFIX='%F{8}| %f'
-  typeset -g POWERLEVEL9K_VCS_SUFFIX='%F{8} |%f'
+  # typeset -g POWERLEVEL9K_VCS_PREFIX='%F{8}| %f'
+  # typeset -g POWERLEVEL9K_VCS_SUFFIX='%F{8} |%f'
 
   # Show status of repositories of these types. You can add svn and/or hg if you are
   # using them. If you do, your prompt may become slow even when your current directory
@@ -1700,3 +1718,5 @@ typeset -g POWERLEVEL9K_CONFIG_FILE=${${(%):-%x}:a}
 
 (( ${#p10k_config_opts} )) && setopt ${p10k_config_opts[@]}
 'builtin' 'unset' 'p10k_config_opts'
+
+typeset -g POWERLEVEL9K_LEFT_SUBSEGMENT_SEPARATOR='%8F | %f'
