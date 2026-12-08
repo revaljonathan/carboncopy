@@ -9,7 +9,7 @@ exportGlyphNames = false
 one = "base"
 two = "straight-neck-serifless"
 three = "flat-top-serifless"
-four = "semi-open-non-crossing-serifless"
+four = "closed-serifless"
 five = "upright-arched-serifless"
 six = "straight-bar"
 seven = "straight-serifed"
@@ -95,7 +95,7 @@ lig-single-arrow-bar = "without-notch"
 one = "base"
 two = "straight-neck-serifless"
 three = "flat-top-serifless"
-four = "semi-open-non-crossing-serifless"
+four = "closed-serifless"
 five = "upright-arched-serifless"
 six = "straight-bar"
 seven = "straight-serifed"
@@ -189,7 +189,7 @@ menu = 700
 css = 700
 
 [buildPlans.Carbonsevka.widths.Normal]
-shape = 500
+shape = 515
 menu = 5
 css = "normal"
 
