@@ -922,8 +922,8 @@ done
   # Custom icon.
   # typeset -g POWERLEVEL9K_CONTEXT_VISUAL_IDENTIFIER_EXPANSION='⭐'
   # Custom prefix.
-  typeset -g POWERLEVEL9K_CONTEXT_PREFIX='%f'
-  typeset -g POWERLEVEL9K_CONTEXT_SUFFIX='%F{8} |%f'
+  # typeset -g POWERLEVEL9K_CONTEXT_PREFIX='%f'
+  # typeset -g POWERLEVEL9K_CONTEXT_SUFFIX='%F{8} |%f'
 
   ###[ virtualenv: python virtual environment (https://docs.python.org/3/library/venv.html) ]###
   # Python virtual environment color.
