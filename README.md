@@ -1,4 +1,4 @@
-# carboncopy
+# dotfiles
 
 this is my dotfiles repo for all my device(s)
 
