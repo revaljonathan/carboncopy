@@ -7,13 +7,4 @@ hosts:
 - bismuth, legion 5
 
 ## stow-ing guide
-1. cd to hosts/ or common/ first 
-2. for scripts
-```bash 
-stow --dotfiles -t ~ --no-folding scripts
-```
-3. anything else
-```bash 
-stow --dotfiles -t ~ mycoolapp
-```
-
+1. run ./stow.sh -h
