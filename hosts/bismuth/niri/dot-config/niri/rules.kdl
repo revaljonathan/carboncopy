@@ -14,9 +14,9 @@ window-rule {
 }
 
 blur {
-    passes 2
-    offset 7
-    noise 0.013
+    passes 3
+    offset 6
+    noise 0.045
     saturation 1.6
 }
 

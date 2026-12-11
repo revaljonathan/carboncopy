@@ -13,9 +13,9 @@
     "main": "#d3dae6",
     "bright": "#f8f9fc"
   },
-  "primary": "#f8b17f",
-  "secondary": "#99befa",
-  "tertiary": "#fcbdd8",
+  "primary": "#99befa",
+  "secondary": "#fcbdd8",
+  "tertiary": "#d5bdff",
   "error": "#f88389",
   "warning": "#f8b17f",
   "success": "#a7d5ae",
