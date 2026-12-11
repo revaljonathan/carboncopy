@@ -4,7 +4,7 @@ if vim.fn.exists("syntax_on") == 1 then
 end
 
 vim.o.termguicolors = true
-vim.g.colors_name = "carboncopy"
+vim.g.colors_name = "aesc"
 
 local palette = require("palette")
 local cc = palette.load()
@@ -230,7 +230,7 @@ for name, opts in pairs(syntax_groups) do
 end
 
 _G.reload_colorscheme = function()
-    package.loaded["carboncopy"] = nil
+    package.loaded["aesc"] = nil
     package.loaded["palette"] = nil
     pcall(dofile, vim.fn.stdpath("config") .. "/plugin/colors.lua")
     if _G.reload_plugin_colors then
@@ -241,7 +241,7 @@ end
 vim.api.nvim_create_user_command("ColorschemeReload", function()
     _G.reload_colorscheme()
     vim.notify("Colorscheme reloaded", vim.log.levels.INFO)
-end, { desc = "Reload colagen/carboncopy colorscheme" })
+end, { desc = "Reload colagen/aesc colorscheme" })
 
 if not _G._colagen_watcher_started then
     _G._colagen_watcher_started = true

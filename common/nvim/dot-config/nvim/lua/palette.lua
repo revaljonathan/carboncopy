@@ -2,10 +2,10 @@ local M = {}
 
 M.generated_path = vim.fn.expand("~/.cache/colagen/nvim.lua")
 
---- Load the colagen-generated palette if available, falling back to carboncopy.
---- Missing keys in the generated table also fall back to carboncopy defaults.
+--- Load the colagen-generated palette if available, falling back to aesc.
+--- Missing keys in the generated table also fall back to aesc defaults.
 function M.load()
-    local cc_ok, fallback = pcall(require, "carboncopy")
+    local cc_ok, fallback = pcall(require, "aesc")
     if not cc_ok or type(fallback) ~= "table" then
         fallback = {}
     end

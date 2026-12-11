@@ -92,12 +92,12 @@ vim.keymap.set("n", "<leader>dt", function()
     vim.diagnostic.enable(not vim.diagnostic.is_enabled())
 end, { desc = "Toggle diagnostics" })
 
--- Reload colorscheme (Carboncopy)
+-- Reload colorscheme (Aesc)
 vim.keymap.set("n", "<leader>cs", function()
     if _G.reload_colorscheme then
         _G.reload_colorscheme()
     else
         pcall(dofile, vim.fn.stdpath("config") .. "/after/plugin/colors.lua")
     end
-    vim.notify("Carboncopy colorscheme reloaded", vim.log.levels.INFO)
-end, { desc = "Reload Carboncopy colorscheme" })
+    vim.notify("Aesc colorscheme reloaded", vim.log.levels.INFO)
+end, { desc = "Reload Aesc colorscheme" })
