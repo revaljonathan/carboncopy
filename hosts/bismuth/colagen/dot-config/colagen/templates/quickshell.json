@@ -1,30 +1,26 @@
 {
-    "shadow": "{{ .colors.scrim.hex }}",
-    "crust": "{{ .colors.scrim.hex }}",
-    "base": "{{ .colors.base.hex }}",
-    "container": "{{ .colors.surface.hex }}",
-    "containerHigh": "{{ .colors.surface.hex }}",
-    "containerHighest": "{{ .colors.surface.hex }}",
+    "surface": "{{ .colors.base.hex }}",
+    "surfaceCard": "{{ .colors.surface.hex }}",
+    "surfaceHigh": "{{ .colors.surface.hex }}",
+    "surfaceHighest": "{{ .colors.surface.hex }}",
+    "surfaceSelected": "{{ .colors.surface.hex }}",
+    "surfacePopup": "{{ .colors.surface.hex }}",
+    "surfaceTrack": "{{ .colors.elevated.hex }}",
+    "scrim": "{{ .colors.scrim.hex }}",
 
-    "outlinevar": "{{ .colors.border.surface.hex }}",
-    "tertiary": "{{ .colors.tertiary.hex }}",
-    "outline": "{{ .colors.border.base.hex }}",
-    "green": "{{ .colors.success.hex }}",
-    "primary": "{{ .colors.primary.hex }}",
-    "on_primary": "{{ .colors.base.hex }}",
-
-    "fg": "{{ .colors.main.hex }}",
-    "onfg": "{{ .colors.base.hex }}",
-    "error": "{{ .colors.error.hex }}",
-    "red": "{{ .colors.error.hex }}",
-    "yellow": "{{ .colors.warning.hex }}",
-    "peach": "{{ .colors.primary.hex }}",
-    "forceblue": "{{ .colors.secondary.hex }}",
-
+    "text": "{{ .colors.main.hex }}",
+    "textMuted": "{{ .colors.dim.hex }}",
+    "icon": "{{ .colors.subtext.hex }}",
     "border": "{{ .colors.border.base.hex }}",
-    "graph": "{{ .colors.elevated.hex }}",
-    "osd": "{{ .colors.elevated.hex }}",
-    "icons": "{{ .colors.subtext.hex }}",
-    "popupbg": "{{ .colors.surface.hex }}",
-    "darkoverlay": "{{ .colors.scrim.hex }}"
+    "borderStrong": "{{ .colors.border.surface.hex }}",
+
+    "accent": "{{ .colors.primary.hex }}",
+    "onAccent": "{{ .colors.base.hex }}",
+    "accentSecondary": "{{ .colors.tertiary.hex }}",
+    "info": "{{ .colors.secondary.hex }}",
+
+    "success": "{{ .colors.success.hex }}",
+    "caution": "{{ .colors.warning.hex }}",
+    "warning": "{{ .colors.warning.hex }}",
+    "danger": "{{ .colors.error.hex }}"
 }
